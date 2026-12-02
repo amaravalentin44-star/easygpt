@@ -88,4 +88,15 @@ def get_batch(
         ``x[b] = data[s : s + T]`` and ``y[b] = data[s + 1 : s + T + 1]`` for a
         start position ``s`` drawn uniformly among all valid positions.
     """
-    raise NotImplementedError("Exercise: get_batch (docs/part1/data.md)")
+
+    #Part I coded here
+    T = context_length
+    B = len(data) - T - 1
+    x = torch.zeros([B, T])
+    
+    for s in range(B):
+        for t in range(T)
+            x[s, t] = data[s+t]
+            y[s, t] = data[s+t+1]
+        
+    return (x, y)
